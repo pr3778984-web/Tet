@@ -1,0 +1,8 @@
+{
+  "name": "TET-1 ગુજરાત — GCERT MCQ બેંક અને અઠવાડિક ટેસ્ટ",
+  "description": "ગુજરાત TET-1 (ધોરણ 1 થી 5) અભ્યાસક્રમ અને GCERT ગુજરાતી પાઠ્યપુસ્તક આધારિત 325+ ટોપિક મુજબ MCQ, અઠવાડિક કસોટીઓ અને A4 PDF ડાઉનલોડ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
